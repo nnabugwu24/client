@@ -10,7 +10,11 @@ import { authenticate, requireCustomer} from "../middleware/authMiddleware.js";
 const router = express.Router();
 
 
-// Escape special regex characters
+
+
+
+
+  //Escape special regex characters
 function escapeRegex(value) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
