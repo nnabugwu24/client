@@ -1,0 +1,55 @@
+{
+  "name": "client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start ",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "contact": "^0.5.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.3",
+    "helmet": "^8.3.0",
+    "js": "^0.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.80.0",
+    "mongoose": "^9.12.0",
+    "multer": "^2.5.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.4.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).",
+  "main": " page.jsx , server.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nnabugwu24/client.git"
+  },
+  "keywords": [],
+  "author": "Emmanuel Orji",
+  "license": "ES6",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/nnabugwu24/client/issues"
+  },
+  "homepage": "https://github.com/nnabugwu24/client#readme"
+}
